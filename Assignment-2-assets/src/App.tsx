@@ -1,6 +1,8 @@
 import { useMemo, useState } from 'react'
 import { ProductList } from './Components/ProductList'
 import itemList from './Assets/random_products_175.json';
+import logoImage from './Assets/Logo.png'
+import shoppingBasketImage from './Assets/shopping-basket.png'
 import './e-commerce-stylesheet.css'
 
 type Product = {
@@ -149,10 +151,10 @@ function App() {
     <div id="container"> 
       <div id="logo-bar">
         <div id="logo-area">
-          <img src="./src/assets/logo.png"></img>
+          <img src={logoImage} alt="Store logo"></img>
         </div>
         <div id="shopping-icon-area">
-          <img id="shopping-icon" onClick={showBasket} src="./src/assets/shopping-basket.png"></img>
+          <img id="shopping-icon" onClick={showBasket} src={shoppingBasketImage} alt="Shopping basket"></img>
           <span id="basket-count">{basketItemCount}</span>
         </div>
         <div id="shopping-area">
